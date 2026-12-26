@@ -9,20 +9,20 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🎓 B.Tech in Computer Science & Engineering, Asansol Engineering College (2024–2028)
-- 📚 Pursuing BBA at IGNOU (2026–2029)
-- 👥 Core Committee Member, Google Developer Group on Campus, AEC
-- 💻 Aspiring Full-Stack Developer
+- * B.Tech in Computer Science & Engineering, Asansol Engineering College (2024–2028)
+- * Pursuing BBA at IGNOU (2026–2029)
+- * Core Committee Member, Google Developer Group on Campus, AEC
+- * Aspiring Full-Stack Developer
 
-## 🛠️ Projects
+## Projects
 
 - **AgriLink**
 - **Unified Scholarship**
 - **Online Job Portal**
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 **Languages**
 
