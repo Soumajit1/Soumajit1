@@ -11,10 +11,10 @@
 
 ## About Me
 
-- * B.Tech in Computer Science & Engineering, Asansol Engineering College (2024–2028)
-- * Pursuing BBA at IGNOU (2026–2029)
-- * Core Committee Member, Google Developer Group on Campus, AEC
-- * Aspiring Full-Stack Developer
+-  B.Tech in Computer Science & Engineering, Asansol Engineering College (2024–2028)
+-  Pursuing BBA at IGNOU (2026–2029)
+-  Core Committee Member, Google Developer Group on Campus, AEC
+-  Aspiring Full-Stack Developer
 
 ## Projects
 
@@ -40,13 +40,13 @@
 
 <img src="https://skillicons.dev/icons?i=aws,gcp,docker,git,github,linux,postman,figma,ps" alt="AWS, Google Cloud, Docker, Git, GitHub, Linux, Postman, Figma, Photoshop" />
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=soumajit1" alt="GitHub streak for soumajit1" />
 </p>
 
-## 🤝 Connect with Me
+##  Connect with Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/soumajit-chakraborty-aec/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
